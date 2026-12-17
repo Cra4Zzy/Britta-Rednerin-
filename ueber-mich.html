@@ -8,6 +8,7 @@
   <meta name="description" content="Lernt Britta Rethfeldt kennen: freie Rednerin aus Bochum mit Herz, Verstand und Ruhrpott-Charme.">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="variant.css">
+  <link rel="stylesheet" href="story.css">
 </head>
 <body>
   <div class="progress" aria-hidden="true"><i></i></div>
@@ -27,26 +28,65 @@
         <p>Menschen, ihre Geschichten und die kleinen Dinge dazwischen – genau das interessiert mich. Mit Herz, Verstand und einer guten Portion Ruhrpott-Charme finde ich Worte, die zu euch passen.</p>
         <a class="button button-primary" href="index.html#kontakt">Lasst uns kennenlernen <span>↗</span></a>
       </div>
-      <figure class="bio-hero-photo" data-reveal><img src="assets/images/britta-persoenlich.webp?v=20261103c" alt="Britta Rethfeldt lacht entspannt im Grünen, in heller Strickjacke" width="1333" height="2000" fetchpriority="high"><figcaption>Britta Rethfeldt · Freie Rednerin</figcaption></figure>
+      <figure class="bio-hero-photo" data-photo>
+        <img src="assets/images/britta-wiese.webp" alt="Britta Rethfeldt auf einer sonnigen Wiese am Waldrand" width="2048" height="1365" fetchpriority="high">
+        <figcaption>Britta Rethfeldt · Freie Rednerin</figcaption>
+      </figure>
     </section>
 
     <section class="bio-intro section-pad">
-      <p class="eyebrow dark-eyebrow">Die Frau hinter den Worten</p>
-      <div><h2>Direkt im Gespräch.<br><em>Fein im Zuhören.</em></h2><div class="bio-text"><p>Ich mag keine aufgesetzten Rollen und keine leeren Floskeln. Lieber stelle ich Fragen, lache mit euch und höre auch auf das, was zwischen den Zeilen steckt. Denn genau dort liegen oft die Geschichten, die einen Menschen oder ein Paar ausmachen.</p><p>Als freie Rednerin gestalte ich Zeremonien mit Gefühl, Humor und Tiefgang. Mal darf es leicht sein, mal still. Entscheidend ist für mich, dass es zu euch und eurem Anlass passt.</p></div></div>
+      <div class="story-width conversation">
+        <div>
+          <p class="eyebrow dark-eyebrow">Die Frau hinter den Worten</p>
+          <h2 data-phrases><span>Direkt im Gespräch.</span> <em>Fein im Zuhören.</em></h2>
+          <div class="bio-text" data-sequence>
+            <p>Ich frage gern nach, wenn ihr euch mitten im Erzählen anschaut und beide lachen müsst. Meistens steckt genau da eine Geschichte, die ich hören möchte.</p>
+            <p>Manchmal braucht es auch einfach eine Pause. Ich lasse euch die Zeit, die ihr braucht. Ihr entscheidet, was davon später in die Rede gehört.</p>
+          </div>
+          <div class="sample" data-sample>
+            <p>So klingt meine Stimme</p>
+            <audio controls preload="metadata" src="assets/audio/britta-stimmprobe.mp3" aria-label="Brittas Stimmprobe">
+              <a href="assets/audio/britta-stimmprobe.mp3">Stimmprobe anhören</a>
+            </audio>
+            <div class="sample-controls" hidden>
+              <button type="button" aria-label="Stimmprobe abspielen"></button>
+              <div class="sound-track">
+                <div class="wave" aria-hidden="true"></div>
+                <input type="range" min="0" max="43.392" step="0.1" value="0" aria-label="Position in der Stimmprobe">
+              </div>
+              <span class="clock">0:43</span>
+            </div>
+          </div>
+        </div>
+        <figure class="story-photo" data-photo>
+          <img src="assets/images/nach-dem-ja.webp" width="1066" height="1599" loading="lazy" alt="Britta umarmt eine Braut nach der Trauung">
+        </figure>
+      </div>
     </section>
 
     <section class="bio-path section-pad">
-      <div class="bio-path-image bio-path-image--bridge" data-reveal><img src="assets/images/britta-bruecke.webp?v=20261103f" alt="Britta Rethfeldt in voller Ansicht auf einer Holzbrücke im Grünen" width="1024" height="1536" loading="lazy" decoding="async"></div>
-      <div class="bio-path-copy" data-reveal><p class="eyebrow">Kopf und Herz</p><h2>Viele Facetten.<br><em>Eine Haltung.</em></h2><p>Meine Erfahrung in der kaufmännischen Führung hat mich gelehrt, klar zu denken, Verantwortung zu übernehmen und Dinge verlässlich zu organisieren. Das gibt auch meiner kreativen Arbeit als Rednerin ein gutes Fundament.</p><p>Als Autorin von „Der Zebra-Pfad“ und zertifizierte Mentaltrainerin beschäftige ich mich mit Perspektiven und der Frage, was Menschen guttut. Ich glaube nicht an den einen richtigen Weg. Ich möchte Möglichkeiten zeigen und euch den Raum lassen, euren eigenen zu finden.</p><p>Auch in meinen „Seelensnacks“ und im Generationen-Talk geht es mir um genau das: Gedanken teilen, neugierig bleiben und miteinander ins Gespräch kommen – gerne mit einem Augenzwinkern.</p></div>
+      <div class="bio-path-image bio-path-image--bridge" data-reveal><img src="assets/images/britta-bruecke.webp?v=20261103f" alt="Britta Rethfeldt in voller Ansicht auf einer Holzbrücke im Grünen" width="1200" height="1800" loading="lazy" decoding="async"></div>
+      <div class="bio-path-copy" data-sequence><p class="eyebrow">Kopf und Herz</p><h2 data-phrases><span>Viele Facetten.</span><br><em>Eine Haltung.</em></h2><p>Meine Erfahrung in der kaufmännischen Führung hat mich gelehrt, klar zu denken, Verantwortung zu übernehmen und Dinge verlässlich zu organisieren. Das gibt auch meiner kreativen Arbeit als Rednerin ein gutes Fundament.</p><p>Als Autorin von „Der Zebra-Pfad“ und zertifizierte Mentaltrainerin beschäftige ich mich mit Perspektiven und der Frage, was Menschen guttut. Ich glaube nicht an den einen richtigen Weg. Ich möchte Möglichkeiten zeigen und euch den Raum lassen, euren eigenen zu finden.</p><p>Auch in meinen „Seelensnacks“ und im Generationen-Talk geht es mir um genau das: Gedanken teilen, neugierig bleiben und miteinander ins Gespräch kommen – gerne mit einem Augenzwinkern.</p></div>
     </section>
 
-    <section class="bio-belief section-pad"><p class="eyebrow">Mein Leitmotiv</p><blockquote>Alles kann. Nichts muss.<br><em>Ihr entscheidet selbst.</em></blockquote><p>Eine Haltung aus meinem Buch „Der Zebra-Pfad“ – und eine, die auch meine Arbeit als Rednerin begleitet. Eure Geschichte gibt die Richtung vor.</p></section>
+    <section class="bio-belief section-pad">
+      <p class="eyebrow">Mein Leitmotiv</p>
+      <blockquote data-phrases><span>Alles kann.</span> <span>Nichts muss.</span><br><em>Ihr entscheidet <span class="ink">selbst.<svg aria-hidden="true" viewBox="0 0 310 23" preserveAspectRatio="none"><path pathLength="1" d="M4 17 C65 7 197 1 294 7 Q322 10 270 11 Q227 12 176 19"/></svg></span></em></blockquote>
+      <p data-reveal>Der Gedanke aus meinem Buch „Der Zebra-Pfad“ begleitet mich auch als Rednerin. Ihr bestimmt, was zu euch passt und was wir weglassen.</p>
+    </section>
 
-    <section class="bio-end section-pad"><div><p class="eyebrow dark-eyebrow">Und jetzt zu euch</p><h2>Erzählt mir,<br><em>was euch ausmacht.</em></h2></div><div><p>Ob freie Trauung, Abschied oder ein Willkommen im Leben: Lasst uns ganz unkompliziert kennenlernen und schauen, ob es menschlich passt.</p><a class="button button-primary" href="index.html#kontakt">Kontakt aufnehmen <span>↗</span></a></div></section>
+    <section class="bio-end section-pad">
+      <div><p class="eyebrow dark-eyebrow">Und jetzt zu euch</p><h2 data-phrases><span>Erzählt mir,</span><br><em>was euch ausmacht.</em></h2></div>
+      <div data-sequence>
+        <p>Ob Trauung, Abschied, Geburtstag oder ein Willkommen im Leben – erzählt mir, was euch gerade bewegt.</p>
+        <a class="button button-primary" href="index.html#kontakt">Kontakt aufnehmen <span>↗</span></a>
+      </div>
+    </section>
   </main>
 
   <footer><div class="footer-brand"><span class="footer-logo logo-frame"><img src="assets/images/britta-logo-original.png" alt="" width="1080" height="1080"></span><strong>Britta Rethfeldt</strong><small>Freie Rednerin · IHK</small></div><div class="footer-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="#top">Nach oben ↑</a></div><p>Mit Herz & Verstand · Bochum</p></footer>
   <script src="script.js"></script>
   <script src="experience.js"></script>
+  <script src="story.js"></script>
 </body>
 </html>

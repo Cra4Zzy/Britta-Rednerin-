@@ -11,7 +11,9 @@
       obs.unobserve(entry.target);
     }
   }, {threshold: 0.12});
-  document.querySelectorAll('main h1, main h2').forEach(heading => observer.observe(heading));
+  document.querySelectorAll('main h1, main h2').forEach(heading => {
+    if (!heading.closest('[data-phrases], [data-reveal], [data-chapters]')) observer.observe(heading);
+  });
 })();
 
 // Ohne Dialog-Unterstützung bleiben die direkten Medienlinks nutzbar.
