@@ -145,7 +145,7 @@
   transition: transform 1.15s var(--motion-ease);
 }
 .chapter-stage .active img { transform: none; }
-#chapter-1 img { object-position: 50% 49%; }
+#chapter-1 img { object-position: 50% 36%; }
 #chapter-3 img { object-position: 50% 57%; }
 #chapter-4 img { object-position: 55% 40%; }
 .enhanced .chapter-copy { grid-area: 1 / 1; align-self: center; }
@@ -303,4 +303,120 @@
       to { translate: 0 3%; }
     }
   }
+}
+
+/* Kontakt */
+.contact {
+  background: #e1e8dc;
+  color: #1c3327;
+  padding-block: clamp(62px, 6.5vw, 106px);
+}
+.contact-layout {
+  width: min(100%, 1320px);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: clamp(50px, 8vw, 132px);
+  align-items: center;
+}
+.contact-intro .eyebrow { color: #455e4c; opacity: 1; }
+.contact-intro h2 {
+  margin: 18px 0 22px;
+  font: 400 clamp(46px, 5.2vw, 78px)/1.01 var(--serif);
+  letter-spacing: -.042em;
+}
+.contact-intro h2 > em { display: block; color: #536f59; }
+.contact-intro > p:not(.eyebrow) {
+  max-width: 39ch;
+  font-size: clamp(16px, 1.16vw, 18px);
+  line-height: 1.65;
+  color: #394d40;
+}
+.contact-person {
+  display: flex;
+  gap: clamp(18px, 2vw, 32px);
+  align-items: center;
+  margin-top: clamp(28px, 3.2vw, 46px);
+}
+.contact-person img {
+  width: clamp(100px, 9.5vw, 144px);
+  height: auto;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  object-position: 44% 34%;
+  border-radius: 50% 50% 3px 3px / 40% 40% 3px 3px;
+}
+.contact-person address { font-size: 16px; font-style: normal; line-height: 1.6; min-width: 0; }
+.contact-person strong {
+  display: block;
+  font: 400 clamp(23px, 1.9vw, 29px)/1.15 var(--serif);
+  letter-spacing: -.02em;
+  margin-bottom: 8px;
+}
+.contact-person a { display: block; width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+.contact-person a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.contact-person address span { display: block; margin-top: 12px; color: #435849; font-size: 14px; line-height: 1.5; }
+.letter {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(22px, 2.2vw, 34px) 28px;
+}
+.letter-wide { grid-column: 1/-1; }
+.letter label { display: block; color: #293f31; font-size: 14px; font-weight: 600; }
+.letter :is(select, input, textarea) {
+  width: 100%;
+  display: block;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  border-bottom: 1px solid #708574;
+  padding: 10px 0 13px;
+  margin-top: 2px;
+  font: 400 16px/1.5 var(--sans);
+  color: #1c3327;
+  transition: box-shadow .22s, border-color .22s;
+}
+.letter select { font: 400 clamp(23px, 1.9vw, 30px)/1.25 var(--serif); cursor: pointer; }
+.letter option { font: 400 16px var(--sans); background: var(--paper); }
+.letter :is(input, textarea)::placeholder { color: #526457; opacity: 1; }
+.letter textarea { resize: vertical; min-height: 96px; }
+.letter :is(select, input, textarea):focus {
+  outline: 2px solid transparent;
+  border-color: #1c3928;
+  box-shadow: 0 1px 0 #1c3928;
+}
+.letter-end { display: flex; align-items: center; gap: 18px 26px; flex-wrap: wrap; }
+.letter-end button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 15px 23px;
+  min-height: 54px;
+  border-radius: 32px;
+  background: #203d2d;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .3s;
+}
+.letter-end button span { font-size: 19px; transition: transform .35s var(--motion-ease); }
+.letter-end button:hover { background: #375d44; }
+.letter-end button:hover span { transform: translate(2px,-2px); }
+.letter-end small { flex: 1 1 195px; font-size: 13px; max-width: 38ch; color: #415347; line-height: 1.6; }
+.letter-end small a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) {
+  .contact-layout { grid-template-columns: minmax(0, 1fr); max-width: 630px; gap: 36px; }
+  .contact-intro h2 { font-size: clamp(40px, 10.25vw, 64px); }
+  .contact-person img { width: clamp(74px, 22vw, 107px); }
+  .contact-person address { font-size: 15px; }
+  .contact-person address span { margin-top: 7px; }
+  .contact-person a { padding-block: 3px; }
+}
+@media (max-width: 540px) {
+  .letter { grid-template-columns: minmax(0, 1fr); gap: 21px; }
+  .letter-end button { width: 100%; }
+  .letter-end small { max-width: none; }
+  .letter textarea { min-height: 120px; }
 }

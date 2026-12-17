@@ -205,7 +205,7 @@
               <h2>Wir lernen uns <em>kennen.</em></h2>
               <p>Bei einem ersten Gespräch erzählt ihr mir, was ihr vorhabt. Ihr hört, wie ich spreche, stellt eure Fragen und spürt, ob es zwischen uns passt.</p>
             </div>
-            <figure><img src="assets/images/britta-persoenlich.webp" width="1333" height="2000" alt="Britta lacht auf einem Waldweg" loading="lazy" decoding="async"></figure>
+            <figure><img src="assets/images/britta-portrait.webp" width="1017" height="1368" alt="Britta Rethfeldt auf einer Holzbrücke im Grünen" loading="lazy" decoding="async"></figure>
           </article>
           <article id="chapter-2">
             <div class="chapter-copy">
@@ -297,26 +297,47 @@
       </div>
     </section>
 
-    <section class="contact section-pad" id="kontakt">
-      <div class="contact-head" data-reveal>
-        <p class="eyebrow">09 / Kennenlernen</p>
-        <h2>Vielleicht ist das<br><em>euer Anfang.</em></h2>
-        <p>Kein Verkaufsgespräch. Einfach schauen, ob es menschlich passt.</p>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-card" data-reveal>
-          <span>Direkt</span>
-          <a href="mailto:info@britta-rethfeldt.de">info@britta-rethfeldt.de ↗</a>
-          <a href="tel:+4915679643315">01567 9643315 ↗</a>
-          <p>Höntroper Gänsereiterweg 18<br>44869 Bochum</p>
+    <section class="contact section-pad" id="kontakt" aria-labelledby="contact-title">
+      <div class="contact-layout">
+        <div class="contact-intro">
+          <p class="eyebrow">09 / Kontakt</p>
+          <h2 id="contact-title" data-phrases><span>Lasst uns</span> <em>kennenlernen.</em></h2>
+          <p>Was habt ihr vor? Schreibt mir ein paar Zeilen oder ruft mich direkt an. Ich freue mich auf euch.</p>
+          <div class="contact-person" data-reveal>
+            <img src="assets/images/nach-dem-ja.webp" width="1066" height="1599" loading="lazy" alt="Britta umarmt eine Braut">
+            <address>
+              <strong>Britta Rethfeldt</strong>
+              <a href="mailto:info@britta-rethfeldt.de">info@britta-rethfeldt.de</a>
+              <a href="tel:+4915679643315">01567 9643315</a>
+              <span>Höntroper Gänsereiterweg 18<br>44869 Bochum</span>
+            </address>
+          </div>
         </div>
-        <form class="contact-form" data-contact-form data-reveal>
-          <label>Wie darf ich euch nennen?<input name="name" required placeholder="Eure Namen"></label>
-          <label>Wie erreiche ich euch?<input name="email" type="email" required placeholder="name@beispiel.de"></label>
-          <label>Worum geht es?<select name="type"><option>Freie Trauung</option><option>Abschiedsfeier</option><option>Kinderwillkommensfest</option><option>Geburtstagsrede</option><option>Etwas anderes</option></select></label>
-          <label>Erzählt kurz von eurem Moment<textarea name="message" rows="4" placeholder="Datum, Ort, was euch wichtig ist ..."></textarea></label>
-          <button class="button button-primary" type="submit">Nachricht vorbereiten <span>↗</span></button>
-          <small>Beim Klick öffnet sich eure E-Mail-App mit der vorbereiteten Nachricht. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</small>
+
+        <form class="letter" data-contact-form aria-label="E-Mail an Britta vorbereiten" action="mailto:info@britta-rethfeldt.de" method="post" enctype="text/plain">
+          <label class="letter-wide">Anlass
+            <select name="type">
+              <option value="" selected>Worum geht es?</option>
+              <option>Freie Trauung</option>
+              <option>Abschiedsfeier</option>
+              <option>Kinderwillkommensfest</option>
+              <option>Geburtstagsrede</option>
+              <option>Etwas anderes</option>
+            </select>
+          </label>
+          <label>Name <span aria-hidden="true">*</span>
+            <input name="name" autocomplete="name" required placeholder="Wie heißt ihr?">
+          </label>
+          <label>E-Mail <span aria-hidden="true">*</span>
+            <input name="email" type="email" autocomplete="email" required placeholder="name@beispiel.de">
+          </label>
+          <label class="letter-wide">Eure Nachricht
+            <textarea name="message" rows="3" placeholder="Was möchtet ihr mir erzählen? Wenn ihr Datum und Ort schon kennt, schreibt sie gern dazu."></textarea>
+          </label>
+          <div class="letter-end letter-wide">
+            <button type="submit">E-Mail vorbereiten <span aria-hidden="true">↗</span></button>
+            <small>Ihr sendet den Entwurf selbst in eurer E-Mail-App. <a href="datenschutz.html">Datenschutz</a><br>* Pflichtfeld</small>
+          </div>
         </form>
       </div>
     </section>

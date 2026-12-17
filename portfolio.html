@@ -63,7 +63,7 @@
           <button type="button" data-filter="places" aria-pressed="false">Orte &amp; Details</button>
         </div>
       </div>
-      <div class="photographs">
+      <div class="photographs" id="photos" role="group" aria-label="Fotoreihe">
         <a href="assets/images/kuss-im-garten.webp" data-kind="people">
           <img src="assets/images/kuss-im-garten.webp" width="1066" height="1600" alt="Das Brautpaar küsst sich unter dem blumengeschmückten Traubogen" loading="lazy" decoding="async">
         </a>
@@ -134,7 +134,12 @@
           <img src="assets/images/tafel-dekoration.webp" width="1800" height="1350" alt="Festlich dekorierter Tisch mit Blumen und Kerzen" loading="lazy" decoding="async">
         </a>
       </div>
-      <button class="more-images text-link" type="button" hidden>Weitere Fotos zeigen <span aria-hidden="true">↓</span></button>
+      <div class="album-nav" hidden>
+        <span class="album-range" aria-live="polite" aria-atomic="true"></span>
+        <div class="album-track" aria-hidden="true"></div>
+        <button type="button" aria-controls="photos" aria-label="Vorherige Fotos" data-page="-1">←</button>
+        <button type="button" aria-controls="photos" aria-label="Weitere Fotos" data-page="1">→</button>
+      </div>
     </section>
 
     <dialog class="viewer" aria-label="Medienansicht">

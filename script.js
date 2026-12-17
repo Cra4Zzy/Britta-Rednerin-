@@ -71,17 +71,17 @@ document.querySelectorAll('[data-topic]').forEach(link => {
 document.querySelector('[data-contact-form]')?.addEventListener('submit', event => {
   event.preventDefault();
   const data = new FormData(event.currentTarget);
-  const subject = `Kennenlernen – ${data.get('type') || 'Zeremonie'}`;
+  const topic = data.get('type');
+  const subject = topic ? `Anfrage – ${topic}` : 'Anfrage an Britta';
   const body = [
-    `Hallo Britta,`,
-    ``,
-    `wir sind ${data.get('name') || ''}.`,
-    `Kontakt: ${data.get('email') || ''}`,
-    `Anlass: ${data.get('type') || ''}`,
-    ``,
-    `${data.get('message') || ''}`,
-    ``,
-    `Liebe Grüße`
-  ].join('\n');
+    'Hallo Britta,',
+    '',
+    ...(topic ? [`Anlass: ${topic}`, ''] : []),
+    data.get('message')?.trim() || 'Ich würde dich gerne kennenlernen.',
+    '',
+    'Liebe Grüße',
+    data.get('name').trim(),
+    data.get('email').trim()
+  ].join('\r\n');
   location.href = `mailto:info@britta-rethfeldt.de?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
