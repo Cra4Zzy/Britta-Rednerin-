@@ -22,7 +22,6 @@
   if (!viewer?.showModal) return;
 
   const films = [...document.querySelectorAll('.film-link')];
-  const covers = [...document.querySelectorAll('.film-pair')];
   const photos = [...document.querySelectorAll('.photographs a')];
   const filters = document.querySelector('.filters');
   const video = viewer.querySelector('video');
@@ -32,14 +31,6 @@
   let selection = photos;
   let slides;
   let index;
-
-  function preview(i) {
-    films.forEach((link, n) => {
-      link.classList.toggle('current', n === i);
-      covers[n].classList.toggle('current', n === i);
-      covers[n].inert = n !== i;
-    });
-  }
 
   // Der sichtbare Ausschnitt folgt den Originalformaten der Fotos.
   const rail = document.querySelector('.photographs');
@@ -151,7 +142,7 @@
     if (isFilm) {
       const title = link.querySelector('.film-name').textContent;
       video.setAttribute('aria-label', title);
-      video.poster = covers[index].querySelector('img').src;
+      video.poster = link.querySelector('img').src;
       video.src = link.href;
       caption.textContent = title;
       // Bei gesperrtem Start bleiben die nativen Bedienelemente verfügbar.
@@ -175,12 +166,8 @@
     display(position);
   }
   films.forEach((link, i) => {
-    link.addEventListener('pointerenter', event => {
-      if (event.pointerType === 'mouse') preview(i);
-    });
-    link.addEventListener('focus', () => preview(i));
+    link.setAttribute('aria-haspopup', 'dialog');
     link.addEventListener('click', event => open(event, films, i));
-    covers[i].addEventListener('click', event => open(event, films, i));
   });
   photos.forEach(photo => {
     photo.addEventListener('click', event => open(event, selection, selection.indexOf(photo)));
@@ -210,5 +197,7 @@
   viewer.addEventListener('click', event => {
     if (event.target.matches('.screen, .viewer, .dismiss')) viewer.close();
   });
-  viewer.addEventListener('close', stopVideo);
+  viewer.addEventListener('close', () => {
+    if (!viewer.open || slides !== films) stopVideo();
+  });
 })();
