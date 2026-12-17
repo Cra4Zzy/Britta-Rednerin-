@@ -53,12 +53,20 @@ if(!reduced && 'IntersectionObserver' in window){
   document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('visible'));
 }
 
-// Keep FAQ intentionally calm: one open item at a time.
-const details = [...document.querySelectorAll('.faq details')];
-details.forEach(item => item.addEventListener('toggle', () => {
-  if(!item.open) return;
-  details.forEach(other => { if(other !== item) other.open = false; });
-}));
+const occasions = [...document.querySelectorAll('.occasion-list details')];
+const prints = document.querySelectorAll('.print-pair');
+occasions.forEach((item, index) => {
+  item.addEventListener('toggle', () => {
+    if (!item.open) return;
+    prints.forEach((pair, i) => pair.classList.toggle('current', i === index));
+  });
+});
+
+document.querySelectorAll('[data-topic]').forEach(link => {
+  link.addEventListener('click', () => {
+    document.querySelector('[data-contact-form] select').value = link.dataset.topic;
+  });
+});
 
 document.querySelector('[data-contact-form]')?.addEventListener('submit', event => {
   event.preventDefault();

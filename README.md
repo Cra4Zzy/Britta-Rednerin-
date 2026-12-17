@@ -14,7 +14,7 @@ Die Demo öffnet beim Absenden die lokale E-Mail-App (`mailto:`). Für Produktio
 ## Technisch
 - Responsive Desktop / Tablet / Mobile
 - Eigene Über-mich-Seite mit Brittas Haltung und ihren beruflichen Facetten
-- Portfolio mit ausgewählten Bildern von Trauungen, Orten und Details
+- Portfolio mit drei lokal gespeicherten Kurzfilmen und einem filterbaren Fotoalbum
 - Sticky Header + Mobile Navigation
 - Scroll-Reveal mit `prefers-reduced-motion`
 - FAQ Accordion
@@ -29,3 +29,9 @@ Die von Britta bereitgestellte Stimmprobe ist als lokale MP3 unter `assets/audio
 
 ## Zusätzliche Fotos
 Das Portfolio wurde um eine weitere Auswahl der bereitgestellten Originalfotos erweitert. Ähnliche und technisch schwächere Aufnahmen wurden nicht zusätzlich eingebunden. Die optimierten Fotos liegen lokal unter `assets/images/`.
+
+
+## Filme und Fotoalbum
+Die MP4-Dateien unter `assets/video/` werden erst bei Auswahl geladen. Der Dialog verwendet einen gemeinsamen Videoplayer. Beim Schließen oder Wechseln stoppt die Wiedergabe. Die Fotogalerie unterstützt Pfeiltasten und Wischgesten. Ohne JavaScript öffnen die Links direkt die Medien.
+
+Vor der Veröffentlichung die Freigaben für alle Fotos, Filme und die verwendete Musik mit Britta abgleichen.
