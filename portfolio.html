@@ -1,175 +1,67 @@
 <!doctype html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#17201c">
-  <title>Portfolio · Britta Rethfeldt, freie Rednerin</title>
-  <meta name="description" content="Drei kurze Filme und ein Fotoalbum mit Britta Rethfeldt, freier Rednerin aus Bochum. Einblicke in freie Trauungen, Geburtstagsreden und persönliche Feiern.">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="variant.css?v=films2">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio · Britta Rethfeldt</title>
+<meta name="description" content="Drei Kurzfilme und 23 Fotografien von persönlichen Momenten, freien Trauungen und Geburtstagen mit Britta Rethfeldt.">
+<meta name="theme-color" content="#293128"><meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="assets/br.png"><link rel="preload" href="assets/cg.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
 </head>
-<body>
-  <div class="progress" aria-hidden="true"><i></i></div>
-  <header class="site-header" data-header>
-    <a class="brand" href="index.html#top" aria-label="Britta Rethfeldt – Startseite"><span class="brand-mark logo-frame"><img src="assets/images/britta-logo-original.png" alt="" width="1080" height="1080"></span><span class="brand-copy"><strong>Britta Rethfeldt</strong><small>Freie Rednerin · IHK</small></span></a>
-    <nav class="desktop-nav" aria-label="Hauptnavigation"><a href="index.html#zeremonien">Zeremonien</a><a href="portfolio.html" aria-current="page">Portfolio</a><a href="ueber-mich.html">Über mich</a><a href="index.html#ablauf">Ablauf</a><a href="index.html#faq">FAQ</a></nav>
-    <a class="header-cta" href="index.html#kontakt">Kennenlernen <span>↗</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle><span></span><span></span><span></span><b class="sr-only">Menü öffnen</b></button>
-  </header>
-  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation" data-mobile-menu><a href="index.html#zeremonien">Zeremonien</a><a href="portfolio.html" aria-current="page">Portfolio</a><a href="ueber-mich.html">Über mich</a><a href="index.html#ablauf">Ablauf</a><a href="index.html#faq">FAQ</a><a href="index.html#kontakt">Gespräch anfragen ↗</a></nav>
-
-  <main id="top">
-    <section class="films" aria-labelledby="film-title">
-      <div class="film-layout">
-        <div class="film-heading">
-          <div>
-            <p class="eyebrow">Portfolio / Kurzfilme</p>
-            <h1 id="film-title">Mitten im <em>Moment.</em></h1>
-          </div>
-          <a class="text-link" href="#einblicke">Zur Fotogalerie <span aria-hidden="true">↓</span></a>
-        </div>
-
-        <div class="film-selection">
-          <a class="film-link" href="assets/video/trauung.mp4">
-            <span class="film-still">
-              <img src="assets/images/trauung-lachen.webp" alt="" width="2000" height="1335" fetchpriority="high">
-            </span>
-            <span class="film-info">
-              <span class="film-name">Freie Trauung</span>
-              <time datetime="PT28S">0:28</time>
-            </span>
-            <span class="film-play"><span class="sr-only">Film abspielen</span></span>
-          </a>
-          <a class="film-link" href="assets/video/feiern.mp4">
-            <span class="film-still">
-              <img src="assets/images/geburtstagsrede.webp" alt="" width="1200" height="1600">
-            </span>
-            <span class="film-info">
-              <span class="film-name">Geburtstag &amp; mehr</span>
-              <time datetime="PT53S">0:53</time>
-            </span>
-            <span class="film-play"><span class="sr-only">Film abspielen</span></span>
-          </a>
-          <a class="film-link" href="assets/video/britta.mp4">
-            <span class="film-still">
-              <img src="assets/images/britta-portrait.webp" alt="" width="1017" height="1368">
-            </span>
-            <span class="film-info">
-              <span class="film-name">Britta persönlich</span>
-              <time datetime="PT20S">0:20</time>
-            </span>
-            <span class="film-play"><span class="sr-only">Film abspielen</span></span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="album section-pad" id="einblicke" aria-labelledby="album-title">
-      <div class="album-heading">
-        <h2 id="album-title">Mein <em>Fotoalbum.</em></h2>
-        <div class="filters" role="group" aria-label="Fotos filtern" hidden>
-          <button type="button" data-filter="all" aria-pressed="true">Alle</button>
-          <button type="button" data-filter="people" aria-pressed="false">Menschen</button>
-          <button type="button" data-filter="places" aria-pressed="false">Orte &amp; Details</button>
-        </div>
-      </div>
-      <div class="photographs" id="photos" role="group" aria-label="Fotoreihe">
-        <a href="assets/images/kuss-im-garten.webp" data-kind="people">
-          <img src="assets/images/kuss-im-garten.webp" width="1066" height="1600" alt="Das Brautpaar küsst sich unter dem blumengeschmückten Traubogen" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/trauung-umarmung.webp" data-kind="people">
-          <img src="assets/images/trauung-umarmung.webp" width="2000" height="1335" alt="Eine herzliche Umarmung nach einer Hochzeit" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/nach-dem-ja.webp" data-kind="people">
-          <img src="assets/images/nach-dem-ja.webp" width="1066" height="1599" alt="Britta umarmt die Braut nach der Trauung" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/trauung-haende.webp" data-kind="people">
-          <img src="assets/images/trauung-haende.webp" width="2000" height="1335" alt="Hände eines Paares während einer Trauungszeremonie" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/trauung-lachen.webp" data-kind="people">
-          <img src="assets/images/trauung-lachen.webp" width="2000" height="1335" alt="Ein Brautpaar lacht während seiner Trauung" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/zeremonie-detail.webp" data-kind="places">
-          <img src="assets/images/zeremonie-detail.webp" width="1350" height="1800" alt="Kerzen und Dekoration an einem Zeremonienplatz" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/traumoment.webp" data-kind="people">
-          <img src="assets/images/traumoment.webp" width="1800" height="1202" alt="Ein Brautpaar schaut sich während einer Zeremonie an" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/britta-brautpaar.webp" data-kind="people">
-          <img src="assets/images/britta-brautpaar.webp" width="944" height="2048" alt="Ein Selfie von Britta mit dem frisch vermählten Paar" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/geburtstagsrede.webp" data-kind="people">
-          <img src="assets/images/geburtstagsrede.webp" width="1200" height="1600" alt="Britta hält eine Rede zum 40. Geburtstag" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/trauung-wald.webp" data-kind="people">
-          <img src="assets/images/trauung-wald.webp" width="2000" height="1335" alt="Ein Brautpaar hält sich auf einem Waldweg an den Händen" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/zeremoniebogen.webp" data-kind="places">
-          <img src="assets/images/zeremoniebogen.webp" width="1350" height="1800" alt="Zeremoniebogen im Grünen mit weißem Stoff" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/trauung-festlich.webp" data-kind="people">
-          <img src="assets/images/trauung-festlich.webp" width="1350" height="1800" alt="Ein Brautpaar steht gemeinsam mit einer weiteren Person im Freien" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/zeremonie-gaeste.webp" data-kind="people">
-          <img src="assets/images/zeremonie-gaeste.webp" width="1800" height="1202" alt="Gäste sitzen nebeneinander während einer Zeremonie" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/hochzeitstorte.webp" data-kind="people">
-          <img src="assets/images/hochzeitstorte.webp" width="1800" height="1202" alt="Ein Paar schneidet gemeinsam seine Hochzeitstorte an" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/britta-wiese.webp" data-kind="people">
-          <img src="assets/images/britta-wiese.webp" width="2048" height="1365" alt="Britta auf einer sonnigen Wiese am Waldrand" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/zeremonie-draussen.webp" data-kind="places">
-          <img src="assets/images/zeremonie-draussen.webp" width="1350" height="1800" alt="Vorbereiteter Platz für eine Zeremonie im Freien" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/zeremonie-raum.webp" data-kind="places">
-          <img src="assets/images/zeremonie-raum.webp" width="1350" height="1800" alt="Vorbereiteter Raum mit Stühlen und einem geschmückten Bogen" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/feierraum-lichter.webp" data-kind="places">
-          <img src="assets/images/feierraum-lichter.webp" width="1350" height="1800" alt="Ein heller Raum mit Lichterketten und gedeckten Tischen" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/festtafel.webp" data-kind="places">
-          <img src="assets/images/festtafel.webp" width="1350" height="1800" alt="Festlich eingedeckter Tisch mit Blumen" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/details-regal.webp" data-kind="places">
-          <img src="assets/images/details-regal.webp" width="1350" height="1800" alt="Dekoratives Holzregal mit Erinnerungsstücken" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/festsaal.webp" data-kind="places">
-          <img src="assets/images/festsaal.webp" width="1800" height="1661" alt="Reihen von gedeckten Tischen in einem großen Saal" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/trauplatz-rot.webp" data-kind="places">
-          <img src="assets/images/trauplatz-rot.webp" width="1350" height="1800" alt="Vorbereiteter Zeremonieplatz mit rotem Teppich" loading="lazy" decoding="async">
-        </a>
-        <a href="assets/images/tafel-dekoration.webp" data-kind="places">
-          <img src="assets/images/tafel-dekoration.webp" width="1800" height="1350" alt="Festlich dekorierter Tisch mit Blumen und Kerzen" loading="lazy" decoding="async">
-        </a>
-      </div>
-      <div class="album-nav" hidden>
-        <span class="album-range" aria-live="polite" aria-atomic="true"></span>
-        <div class="album-track" aria-hidden="true"></div>
-        <button type="button" aria-controls="photos" aria-label="Vorherige Fotos" data-page="-1">←</button>
-        <button type="button" aria-controls="photos" aria-label="Weitere Fotos" data-page="1">→</button>
-      </div>
-    </section>
-
-    <dialog class="viewer" aria-label="Medienansicht">
-      <button class="dismiss" type="button" aria-label="Schließen" autofocus>×</button>
-      <div class="screen">
-        <video playsinline controls preload="none" hidden></video>
-        <img alt="" hidden>
-      </div>
-      <div class="viewer-bar">
-        <button type="button" aria-label="Zurück" data-step="-1">←</button>
-        <p aria-live="polite"></p>
-        <button type="button" aria-label="Weiter" data-step="1">→</button>
-      </div>
-    </dialog>
-
-    <section class="portfolio-cta section-pad"><div><p class="eyebrow">Und eure Geschichte?</p><h2>Lasst uns etwas<br><em>Eigenes daraus machen.</em></h2></div><div><p>Ihr plant einen besonderen Anlass? Ich freue mich darauf, euch kennenzulernen und mehr über eure Wünsche zu erfahren.</p><a class="button button-primary" href="index.html#kontakt">Unverbindlich anfragen <span>↗</span></a></div></section>
-  </main>
-  <footer><div class="footer-brand"><span class="footer-logo logo-frame"><img src="assets/images/britta-logo-original.png" alt="" width="1080" height="1080"></span><strong>Britta Rethfeldt</strong><small>Freie Rednerin · IHK</small></div><div class="footer-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="#top">Nach oben ↑</a></div><p>Mit Herz & Verstand · Bochum</p></footer>
-  <script src="script.js"></script>
-  <script src="experience.js?v=films2"></script>
-</body>
-</html>
+<body id="start" class="inner portfolio">
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="paper"><div class="bar"><a href="index.html" class="brand"><img src="assets/br.png" alt="">Britta Rethfeldt</a>
+<nav id="menu" aria-label="Hauptnavigation">
+<a href="index.html#zeremonien">Anlässe</a>
+<a aria-current="page" href="portfolio.html">Portfolio</a>
+<a href="ueber-mich.html">Über mich</a>
+<a href="index.html#ablauf">Ablauf</a>
+<a href="index.html#faq">Fragen</a>
+<a class="small-contact" href="index.html#kontakt">Kontakt</a>
+</nav>
+<a href="index.html#kontakt" class="outline"><svg aria-hidden="true" viewBox="0 0 24 24" class="i mail" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.7"/><path d="m3 6 8 6q1 1 2 0l8-6"/></svg>Kontakt</a>
+<button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Menü öffnen"><i></i><i></i></button></div></header>
+<main id="inhalt">
+<section class="cinema">
+<div class="center"><p class="label">Portfolio · Kurzfilme</p><h1>Mitten im Moment.</h1>
+<p>Wie klingt eine freie Trauung? Was passiert kurz vor einer Feier? Kommt für einen Augenblick mit.</p></div>
+<div class="movies wrap"><button data-film="trauung" data-url="assets/trauung.mp4" aria-label="Freie Trauung abspielen, 0:28">
+<img src="assets/trauung-lachen.webp" alt=""><span class="circle"><svg aria-hidden="true" viewBox="0 0 24 24" class="i play" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M6 4Q6 2 8 3L21 11Q22.5 12 21 13L8 21Q6 22 6 20Z"/></svg></span>
+<span class="film-caption">Freie Trauung<time>0:28</time></span></button><button data-film="feiern" data-url="assets/feiern.mp4" aria-label="Geburtstag & mehr abspielen, 0:53">
+<img src="assets/geburtstagsrede.webp" alt=""><span class="circle"><svg aria-hidden="true" viewBox="0 0 24 24" class="i play" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M6 4Q6 2 8 3L21 11Q22.5 12 21 13L8 21Q6 22 6 20Z"/></svg></span>
+<span class="film-caption">Geburtstag & mehr<time>0:53</time></span></button><button data-film="britta" data-url="assets/britta.mp4" aria-label="Britta persönlich abspielen, 0:20">
+<img src="assets/britta.webp" alt=""><span class="circle"><svg aria-hidden="true" viewBox="0 0 24 24" class="i play" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M6 4Q6 2 8 3L21 11Q22.5 12 21 13L8 21Q6 22 6 20Z"/></svg></span>
+<span class="film-caption">Britta persönlich<time>0:20</time></span></button></div><div class="center"><a class="link" href="#einblicke">Zum Fotoalbum</a></div>
+</section>
+<section class="photos wrap pad" id="einblicke">
+<div class="shelf"><div><p class="label">Einblicke</p><h2>Mein Fotoalbum.</h2></div>
+<div class="filters" role="group" aria-label="Fotos filtern"><button data-filter="all" aria-pressed="true">Alle</button><button data-filter="people" aria-pressed="false">Menschen</button><button data-filter="places" aria-pressed="false">Orte &amp; Details</button></div></div>
+<div class="photolist" id="album"><button data-photo="0" data-kind="people" aria-label="Foto vergrößern – Das Brautpaar küsst sich unter dem blumengeschmückten Traubogen"><img src="assets/kuss-im-garten.webp" alt="Das Brautpaar küsst sich unter dem blumengeschmückten Traubogen" loading="lazy"></button>
+<button data-photo="1" data-kind="people" aria-label="Foto vergrößern – Eine herzliche Umarmung nach einer Hochzeit"><img src="assets/trauung-umarmung.webp" srcset="assets/trauung-umarmung.webp 2000w, assets/trauung-umarmung-3840.webp 3840w" sizes="(max-width: 920px) 47vw, 25vw" alt="Eine herzliche Umarmung nach einer Hochzeit" loading="lazy"></button>
+<button data-photo="2" data-kind="people" aria-label="Foto vergrößern – Britta umarmt die Braut nach der Trauung"><img src="assets/nach-dem-ja.webp" alt="Britta umarmt die Braut nach der Trauung" loading="lazy"></button>
+<button data-photo="3" data-kind="people" aria-label="Foto vergrößern – Hände eines Paares während einer Trauungszeremonie"><img src="assets/trauung-haende.webp" srcset="assets/trauung-haende.webp 2000w, assets/trauung-haende-3840.webp 3840w" sizes="(max-width: 920px) 47vw, 25vw" alt="Hände eines Paares während einer Trauungszeremonie" loading="lazy"></button>
+<button data-photo="4" data-kind="people" aria-label="Foto vergrößern – Ein Brautpaar lacht während seiner Trauung"><img src="assets/trauung-lachen.webp" alt="Ein Brautpaar lacht während seiner Trauung" loading="lazy"></button>
+<button data-photo="5" data-kind="places" aria-label="Foto vergrößern – Kerzen und Dekoration an einem Zeremonienplatz"><img src="assets/zeremonie-detail.webp" alt="Kerzen und Dekoration an einem Zeremonienplatz" loading="lazy"></button>
+<button data-photo="6" data-kind="people" aria-label="Foto vergrößern – Ein Brautpaar schaut sich während einer Zeremonie an"><img src="assets/traumoment.webp" alt="Ein Brautpaar schaut sich während einer Zeremonie an" loading="lazy"></button>
+<button data-photo="7" data-kind="people" aria-label="Foto vergrößern – Ein Selfie von Britta mit dem frisch vermählten Paar"><img src="assets/britta-brautpaar.webp" alt="Ein Selfie von Britta mit dem frisch vermählten Paar" loading="lazy"></button>
+<button data-photo="8" data-kind="people" aria-label="Foto vergrößern – Britta hält eine Rede zum 40. Geburtstag"><img src="assets/geburtstagsrede.webp" alt="Britta hält eine Rede zum 40. Geburtstag" loading="lazy"></button>
+<button data-photo="9" data-kind="people" aria-label="Foto vergrößern – Ein Brautpaar hält sich auf einem Waldweg an den Händen"><img src="assets/trauung-wald.webp" srcset="assets/trauung-wald-1280.webp 1280w, assets/trauung-wald.webp 2000w, assets/trauung-wald-2560.webp 2560w, assets/trauung-wald-4096.webp 4096w" sizes="(max-width: 920px) 47vw, 25vw" alt="Ein Brautpaar hält sich auf einem Waldweg an den Händen" loading="lazy"></button>
+<button data-photo="10" data-kind="places" aria-label="Foto vergrößern – Zeremoniebogen im Grünen mit weißem Stoff"><img src="assets/zeremoniebogen.webp" alt="Zeremoniebogen im Grünen mit weißem Stoff" loading="lazy"></button>
+<button data-photo="11" data-kind="people" aria-label="Foto vergrößern – Ein Brautpaar steht gemeinsam mit einer weiteren Person im Freien"><img src="assets/trauung-festlich.webp" alt="Ein Brautpaar steht gemeinsam mit einer weiteren Person im Freien" loading="lazy"></button>
+<button data-photo="12" data-kind="people" aria-label="Foto vergrößern – Gäste sitzen nebeneinander während einer Zeremonie"><img src="assets/zeremonie-gaeste.webp" alt="Gäste sitzen nebeneinander während einer Zeremonie" loading="lazy"></button>
+<button data-photo="13" data-kind="people" aria-label="Foto vergrößern – Ein Paar schneidet gemeinsam seine Hochzeitstorte an"><img src="assets/hochzeitstorte.webp" alt="Ein Paar schneidet gemeinsam seine Hochzeitstorte an" loading="lazy"></button>
+<button data-photo="14" data-kind="people" aria-label="Foto vergrößern – Britta auf einer sonnigen Wiese am Waldrand"><img src="assets/britta-wiese.webp" alt="Britta auf einer sonnigen Wiese am Waldrand" loading="lazy"></button>
+<button data-photo="15" data-kind="places" aria-label="Foto vergrößern – Vorbereiteter Platz für eine Zeremonie im Freien"><img src="assets/zeremonie-draussen.webp" alt="Vorbereiteter Platz für eine Zeremonie im Freien" loading="lazy"></button>
+<button data-photo="16" data-kind="places" aria-label="Foto vergrößern – Vorbereiteter Raum mit Stühlen und einem geschmückten Bogen"><img src="assets/zeremonie-raum.webp" alt="Vorbereiteter Raum mit Stühlen und einem geschmückten Bogen" loading="lazy"></button>
+<button data-photo="17" data-kind="places" aria-label="Foto vergrößern – Ein heller Raum mit Lichterketten und gedeckten Tischen"><img src="assets/feierraum-lichter.webp" alt="Ein heller Raum mit Lichterketten und gedeckten Tischen" loading="lazy"></button>
+<button data-photo="18" data-kind="places" aria-label="Foto vergrößern – Festlich eingedeckter Tisch mit Blumen"><img src="assets/festtafel.webp" alt="Festlich eingedeckter Tisch mit Blumen" loading="lazy"></button>
+<button data-photo="19" data-kind="places" aria-label="Foto vergrößern – Dekoratives Holzregal mit Erinnerungsstücken"><img src="assets/details-regal.webp" alt="Dekoratives Holzregal mit Erinnerungsstücken" loading="lazy"></button>
+<button data-photo="20" data-kind="places" aria-label="Foto vergrößern – Reihen von gedeckten Tischen in einem großen Saal"><img src="assets/festsaal.webp" alt="Reihen von gedeckten Tischen in einem großen Saal" loading="lazy"></button>
+<button data-photo="21" data-kind="places" aria-label="Foto vergrößern – Vorbereiteter Zeremonieplatz mit rotem Teppich"><img src="assets/trauplatz-rot.webp" alt="Vorbereiteter Zeremonieplatz mit rotem Teppich" loading="lazy"></button>
+<button data-photo="22" data-kind="places" aria-label="Foto vergrößern – Festlich dekorierter Tisch mit Blumen und Kerzen"><img src="assets/tafel-dekoration.webp" alt="Festlich dekorierter Tisch mit Blumen und Kerzen" loading="lazy"></button>
+</div>
+<div class="pager"><button class="page-prev" aria-label="Vorherige Fotos"><svg aria-hidden="true" viewBox="0 0 24 24" class="i chev" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button><span aria-live="polite"></span><button class="page-next" aria-label="Weitere Fotos"><svg aria-hidden="true" viewBox="0 0 24 24" class="i chev" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button></div></section><section class="closing pad"><div class="wrap center reveal"><svg aria-hidden="true" viewBox="0 0 42 42" class="i twig" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M4 38Q24 26 32 7M14 31Q4 27 9 15Q16 22 14 31M18 28Q29 19 36 24Q31 31 18 28M23 22Q16 15 21 5Q27 12 23 22M28 15Q29 4 39 2Q36 12 28 15Z"/></svg><h2>Und eure Geschichte?</h2><p>Ihr plant einen besonderen Anlass? Ich freue mich darauf, euch kennenzulernen und mehr über eure Wünsche zu erfahren.</p><a href="index.html#kontakt" class="pill dark">Unverbindlich anfragen</a></div></section>
+</main>
+<footer><a href="index.html" class="brand"><img src="assets/br.png" alt="">Britta Rethfeldt</a><div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="#start">Nach oben</a></div></footer>
+<dialog id="media" aria-label="Einblicke"><button class="close" aria-label="Schließen"><svg aria-hidden="true" viewBox="0 0 24 24" class="i cross" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14m0-14L5 19"/></svg></button><button class="prev" aria-label="Vorheriges Foto"><svg aria-hidden="true" viewBox="0 0 24 24" class="i chev" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button><div class="canvas"></div><button class="next" aria-label="Nächstes Foto"><svg aria-hidden="true" viewBox="0 0 24 24" class="i chev" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button></dialog>
+</body></html>

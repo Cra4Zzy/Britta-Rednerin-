@@ -1,37 +1,18 @@
-# Britta Rethfeldt – Premium Relaunch Demo
+# Britta Rethfeldt – Freie Rednerin
 
-Statische, responsive Demo-Website ohne Build-Schritt.
+Die fünf statischen Seiten laufen ohne Build-Schritt. Für eine lokale Vorschau im Projektordner `python3 -m http.server 8000` starten und [die Startseite](http://localhost:8000/) öffnen.
 
-## Start
-`index.html` direkt im Browser öffnen oder den Ordner auf GitHub Pages / Netlify / Vercel hochladen.
+- [Startseite](index.html) mit Bildwechsel per Pfeilen, Tastatur oder Wischgeste, Stimmprobe, vier Anlässen, Ablauf, Galerie, FAQ und Kontakt
+- [Portfolio](portfolio.html) mit drei Filmen und 23 Fotos in einer filterbaren Galerie
+- [Über mich](ueber-mich.html) mit Videogruß und Stimmprobe
+- [Impressum](impressum.html) und [Datenschutz](datenschutz.html)
 
-## Bilder
-Die eingebundenen Fotos stammen aus dem bereitgestellten Bildmaterial und liegen für das Web optimiert unter `assets/images/`. Brittas Auftraggeber bestätigt, dass die erforderlichen Rechte an den zur Verfügung gestellten Fotos vorliegen.
+Die Seiten verwenden gemeinsam `style.css` und `app.js`. Die aktuellen Medien und Schriften liegen direkt in `assets/`. Frühere Dateien in den Unterordnern bleiben für bestehende Links erreichbar.
 
-## Kontaktformular
-Die Demo öffnet beim Absenden die lokale E-Mail-App (`mailto:`). Für Produktion sollte ein echter Formular-Endpunkt ergänzt werden.
+## Vor dem öffentlichen Start
 
-## Technisch
-- Responsive Desktop / Tablet / Mobile
-- Eigene Über-mich-Seite mit Brittas Haltung und ihren beruflichen Facetten
-- Portfolio mit drei lokal gespeicherten Kurzfilmen und einem filterbaren Fotoalbum
-- Sticky Header + Mobile Navigation
-- Scroll-Reveal mit `prefers-reduced-motion`
-- FAQ Accordion
-- Mailto-Kontaktflow
-- Keine Frameworks, keine Build-Tools
+Alle Seiten sind als Vorschau mit `noindex,nofollow` gekennzeichnet. Die Angaben zum tatsächlichen Hosting, den Empfängern, möglichen Drittlandübermittlungen und Protokollfristen fehlen noch. Impressum, Datenschutz, Bildnachweise sowie Freigaben für Fotos, Filme und Musik mit Britta prüfen. Anschließend die Indexierung festlegen.
 
-## Rechtliche Seiten – vor Veröffentlichung prüfen
-Impressum und Datenschutz sind Entwürfe auf Basis der bisherigen Website und der aktuellen technischen Vorschau. Betreiberangaben, Wirtschafts-ID, Verbraucherstreitbeilegung sowie Bildnachweise mit Britta abgleichen. Die Datenschutzseite benötigt insbesondere den tatsächlichen Hosting-Anbieter, dessen Speicherfristen, etwaige Datenempfänger und Drittlandübermittlungen. Die Schriften DM Sans und DM Serif Display werden lokal eingebunden; die OFL-Lizenztexte liegen im Schriftordner. Nach Änderung der Technik Datenschutzerklärung erneut abgleichen. Die Texte fachlich prüfen lassen und bei Änderungen der Technik aktualisieren. Bei vereinbarter Urhebernennung die zugehörigen Bildnachweise ergänzen.
+Das Kontaktformular öffnet einen E-Mail-Entwurf im lokalen Mailprogramm. Die Website selbst versendet und speichert keine Anfragen. Die Nachricht kann auch kopiert werden.
 
-## Stimmprobe
-Die von Britta bereitgestellte Stimmprobe ist als lokale MP3 unter `assets/audio/britta-stimmprobe.mp3` eingebunden und wird über den Player auf der Startseite abgespielt.
-
-## Zusätzliche Fotos
-Das Portfolio wurde um eine weitere Auswahl der bereitgestellten Originalfotos erweitert. Ähnliche und technisch schwächere Aufnahmen wurden nicht zusätzlich eingebunden. Die optimierten Fotos liegen lokal unter `assets/images/`.
-
-
-## Filme und Fotoalbum
-Die MP4-Dateien unter `assets/video/` werden erst bei Auswahl geladen. Der Dialog verwendet einen gemeinsamen Videoplayer. Beim Schließen oder Wechseln stoppt die Wiedergabe. Die Fotogalerie unterstützt Pfeiltasten und Wischgesten. Ohne JavaScript öffnen die Links direkt die Medien.
-
-Vor der Veröffentlichung die Freigaben für alle Fotos, Filme und die verwendete Musik mit Britta abgleichen.
+Weitere Hinweise zu den [Medien und Schriften](Liesmich.md).
