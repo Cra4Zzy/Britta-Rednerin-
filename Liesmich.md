@@ -1,6 +1,6 @@
 # Medien und Schriften
 
-Das erste Titelbild ist Brittas Brückenporträt aus dem aktuellen Upload. Die Datei liegt unverändert unter `assets/britta-portrait.webp`. Im Titelbereich von „Über mich“ ist das Wiesenfoto zu sehen.
+Das erste Titelbild zeigt die weite Aufnahme auf der Holzbrücke (`assets/britta-bruecke-weit.webp`). Der engere Ausschnitt aus dem Upload bleibt unter `assets/britta-portrait.webp` erhalten. Im Titelbereich von „Über mich“ ist das Wiesenfoto zu sehen.
 
 Die Fotos und die Stimmprobe stammen aus dem Projekt. Das für den Kontaktbereich generierte Stillleben mit Briefpapier und Füller wird nur dort eingesetzt.
 
